@@ -12,6 +12,8 @@ The 'ST for browser' library provides access to ST API for browsers.
 > [SomeThings Engines](https://github.com/unlevel-team/ST.Engines) [(wiki)](https://github.com/unlevel-team/ST.Engines/wiki)
 >
 > [SomeThings Network](https://github.com/unlevel-team/ST.Network) [(wiki)](https://github.com/unlevel-team/ST.Network/wiki)
+>
+> [SomeThings Console application](https://github.com/unlevel-team/st-console-app) [(wiki)](https://github.com/unlevel-team/st-console-app/wiki)
 
 
 ## How to
