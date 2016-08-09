@@ -35,7 +35,10 @@ The 'ST for browser' library provides access to ST API for browsers.
 
 
 ## Documents
-* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+* [SomeThings documents](http://unlevelteam.esy.es/st-docs/dev-docs/)  [(repo at bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+* [SomeThings for browser documents](http://unlevelteam.esy.es/st-docs/dev-docs/ST.forBrowser/jsdoc_out/index.html) 
 
 
 ### Logic diagrams
